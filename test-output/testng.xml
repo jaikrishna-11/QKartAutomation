@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="QKartSuite">
+	<test name="RegisterTest">
+		<classes>
+
+			<class name="testcases.HomePageTest" />
+			<class name="testcases.RegisterTestCase" />
+			<class name="testcases.LoginTestCase" />
+			<class name="testcases.ProductTestCase"/>
+		</classes>
+	</test>
+</suite>

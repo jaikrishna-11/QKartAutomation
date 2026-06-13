@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [QKartSuite]">
+  <test thread-count="5" name="RegisterTest(failed)">
+    <classes>
+      <class name="testcases.LoginTestCase">
+        <methods>
+          <include name="loginTest"/>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- testcases.LoginTestCase -->
+      <class name="testcases.ProductTestCase">
+        <methods>
+          <include name="tearDown"/>
+          <include name="productListTest"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- testcases.ProductTestCase -->
+      <class name="testcases.RegisterTestCase">
+        <methods>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+          <include name="registerTest"/>
+        </methods>
+      </class> <!-- testcases.RegisterTestCase -->
+      <class name="testcases.HomePageTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="setUp"/>
+          <include name="verifyHomePageElements"/>
+        </methods>
+      </class> <!-- testcases.HomePageTest -->
+    </classes>
+  </test> <!-- RegisterTest(failed) -->
+</suite> <!-- Failed suite [QKartSuite] -->
