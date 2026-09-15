@@ -4,7 +4,6 @@ import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.chrome.ChromeDriver;
 import org.testng.annotations.AfterMethod;
 import org.testng.annotations.BeforeMethod;
-
 import io.github.bonigarcia.wdm.WebDriverManager;
 
 public class TestBase {
@@ -16,10 +15,14 @@ public class TestBase {
 
         System.out.println("Launching browser...");
 
-        WebDriverManager.chromedriver().setup();
+        WebDriverManager.chromedriver()
+                .driverVersion("152.0.7977.84")
+                .setup();
+
         driver = new ChromeDriver();
 
         driver.manage().window().maximize();
+
         driver.manage().deleteAllCookies();
 
         driver.get("https://crio-qkart-frontend-qa.vercel.app/");
